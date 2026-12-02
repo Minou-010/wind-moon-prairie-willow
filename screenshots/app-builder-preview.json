@@ -1,0 +1,36 @@
+{
+  "url": "http://127.0.0.1:8080/",
+  "viewports": {
+    "desktop": {
+      "width": 1280,
+      "height": 800,
+      "status": 200,
+      "title": "Chronoverre — du cycle de Rankine au couple vectoriel",
+      "hasCanvas": false,
+      "bodyTextLen": 7702,
+      "bodyTextHash": "cf9d0226814f302051c55d5cc76a5dbd46d633b69f5f2588e59a91022bb285f5",
+      "bodyTextPrefix": "Aller au contenu Chronoverre Thèse Chronologie Propulsion Sûreté",
+      "horizontalOverflow": false,
+      "consoleErrors": [],
+      "pageErrors": [],
+      "screenshot": "/workspace/screenshots/app-builder-preview.png"
+    },
+    "mobile": {
+      "width": 390,
+      "height": 844,
+      "status": 200,
+      "title": "Chronoverre — du cycle de Rankine au couple vectoriel",
+      "hasCanvas": false,
+      "bodyTextLen": 7639,
+      "bodyTextHash": "a8ca049810aa89be549c60d26e55e1daf9802e3a0a56eb1058efb83e7956579a",
+      "bodyTextPrefix": "Aller au contenu Chronoverre ATLAS · 1769 — 2026 Du cycle de Ran",
+      "horizontalOverflow": false,
+      "consoleErrors": [],
+      "pageErrors": [],
+      "screenshot": "/workspace/screenshots/app-builder-preview-mobile.png"
+    }
+  },
+  "brandWarnings": [],
+  "authWarnings": [],
+  "verdictFile": "/workspace/screenshots/app-builder-preview.json"
+}
